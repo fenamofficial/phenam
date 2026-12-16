@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl" data-theme="dark">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Phenam | رزومه تیمی هوش مصنوعی، محتوا و رشد پیج</title>
+<title>Phenam | AI, Content & Growth Team</title>
 <meta name="claude:search" content="رزومه‌ی تیمی چهارنفره با ظاهر تیره و طلایی برای دریافت پروژه. شامل خدمات تیم، اتوماسیون و ایجنت هوش مصنوعی، تولید محتوا، سناریونویسی، رشد پیج اینستاگرام، سئو و محتوای انگلیسی، همراه با معرفی اعضا. شبیه کاتالوگ یا پورتفولیوی تیمی.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&family=Playfair+Display:wght@600;800&display=swap">
 <style>
@@ -82,6 +82,19 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:34px}
 .top span button{margin-inline-start:6px}
 html[dir=ltr] .m ul{padding-right:0;padding-left:18px}
 html[lang=en] h1,html[lang=en] h2,html[lang=en] .bn{font-family:'Playfair Display',Georgia,serif}
+.logo{width:110px;height:110px;margin:0 auto 14px;display:grid;place-items:center}
+.logo img{max-width:100%;max-height:100%}
+.logo.empty{border:1px dashed var(--gold);border-radius:50%;color:var(--gold)}.logo.empty::after{content:"LOGO";font-size:13px}
+.hb{margin-inline-start:8px;margin-top:16px}
+.my{display:block;text-align:center;margin-top:auto;padding:10px 16px;border-radius:30px;background:linear-gradient(90deg,var(--gold2),var(--gold));font-weight:800;animation:glow 2s infinite}
+.m a.my{color:var(--bg);border:0;font-size:14px}
+@keyframes glow{0%{box-shadow:0 0 0 0 rgba(212,175,106,.6)}100%{box-shadow:0 0 0 14px rgba(212,175,106,0)}}
+@media(prefers-reduced-motion:reduce){.my{animation:none}}
+.cf{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cf label{display:flex;flex-direction:column;font-size:13px;color:var(--muted)}.cf .full{grid-column:1/-1}
+.cf input,.cf select,.cf textarea{width:100%;font:inherit;font-size:16px;color:var(--text);background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.cf button{border:0;cursor:pointer;justify-self:center}#st{text-align:center}
+.loc iframe{width:100%;height:260px;border:0;border-radius:16px}.loc h3{margin-bottom:10px}
+@media(max-width:560px){.cf{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -89,10 +102,11 @@ html[lang=en] h1,html[lang=en] h2,html[lang=en] .bn{font-family:'Playfair Displa
 <div class="top"><span>PHENAM · ۱۴۰۵</span><span><button id="lg" type="button">EN</button><button id="th" type="button">روشن / تیره</button></span></div>
 
 <section class="hero">
+<div class="logo"><img src="logo.png" alt="Phenam logo" onerror="this.parentNode.classList.add('empty');this.remove()"></div>
 <div class="kicker" style="font-size:clamp(26px,6vw,40px);letter-spacing:10px;font-weight:800;margin-bottom:6px">PHENAM</div>
 <h1>تیمی چهارنفره برای ساختن، رشد دادن و خودکار کردن کسب‌وکار شما</h1>
 <p>از ایجنت و اتوماسیون هوش مصنوعی تا سناریو، ریلز، استوری و سئو؛ همه‌چیز در یک تیم، برای پروژه‌های برند و کسب‌وکار.</p>
-<a class="cta" href="#works">مشاهده نمونه‌کارها</a>
+<a class="cta" href="#works">مشاهده نمونه‌کارها</a> <a class="btn2 hb" href="#consult">درخواست مشاوره</a>
 </section>
 
 <div class="card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px"><div><h3>ارتباط با ما</h3><p>مانا حسینی · مدیر تیم Phenam</p></div><a class="ltr" href="tel:+989302182672" style="padding:6px 24px;border-radius:24px;border:1px solid var(--gold);color:var(--gold2);text-decoration:none;font-size:17px;font-weight:600;letter-spacing:1px">0930 218 2672</a></div>
@@ -124,7 +138,7 @@ html[lang=en] h1,html[lang=en] h2,html[lang=en] .bn{font-family:'Playfair Displa
 <li>سئوی سایت گیلانجا و استاد مسجدی</li>
 <li>کارشناسی مهندسی شبکه‌های کامپیوتری؛ ارشد تجارت الکترونیک، دانشگاه گیلان</li>
 </ul>
-<a class="ltr" href="https://faezehmirvahabi-eng.github.io/Portfolio/" target="_blank" rel="noopener">Portfolio ↗</a>
+<a class="my" href="https://faezehmirvahabi-eng.github.io/Portfolio/" target="_blank" rel="noopener">مشاهده پورتفولیوی فائزه ↗</a>
 </article>
 
 <article class="card m">
@@ -177,21 +191,37 @@ html[lang=en] h1,html[lang=en] h2,html[lang=en] .bn{font-family:'Playfair Displa
 <div class="card"><h3>رشد</h3><p>تحلیل و بهبود</p></div>
 </div>
 
+<h2 id="consult">درخواست مشاوره</h2>
+<form class="card cf" id="cf">
+<label><span>نام و نام خانوادگی</span><input name="name" required autocomplete="name"></label>
+<label><span>شماره تماس</span><input name="phone" type="tel" required autocomplete="tel" dir="ltr"></label>
+<label><span>ایمیل (اختیاری)</span><input name="email" type="email" autocomplete="email" dir="ltr"></label>
+<label><span>خدمت مورد نظر</span><select name="service"><option value="AI & automation">اتوماسیون و ایجنت هوش مصنوعی</option><option value="Content">تولید محتوا با هوش مصنوعی</option><option value="Growth & SEO">رشد پیج و سئو</option><option value="English content">محتوای انگلیسی و ویراستاری</option></select></label>
+<label class="full"><span>توضیحات پروژه</span><textarea name="message" rows="4"></textarea></label>
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<button class="btn full" type="submit">ارسال درخواست</button>
+<p class="full" id="st" role="status"></p>
+</form>
+
 <h2>ارتباط با ما</h2>
-<div class="card ct"><div style="color:var(--muted);font-size:13px">مدیر تیم</div><h3 style="margin:2px 0 8px;font-size:20px;font-weight:800">مانا حسینی</h3><p>برای دریافت مشاوره و شروع پروژه، با مدیر تیم تماس بگیرید.</p><div class="cl"><a class="ltr btn" href="tel:+989302182672">0930 218 2672</a><a id="em" class="ltr btn2" style="display:none"></a></div></div>
+<div class="card ct"><div style="color:var(--muted);font-size:13px">مدیر تیم</div><h3 style="margin:2px 0 8px;font-size:20px;font-weight:800">مانا حسینی</h3><div class="cl"><a class="ltr btn" href="tel:+989302182672">0930 218 2672</a><a id="em" class="ltr btn2" style="display:none"></a></div></div>
+
+<h2>موقعیت ما</h2>
+<div class="card loc"><h3>📍 <span>ایران، گیلان، رشت</span></h3><iframe title="Rasht map" loading="lazy" src="https://maps.google.com/maps?q=Rasht,Gilan,Iran&z=12&output=embed"></iframe></div>
 <footer>Phenam · رشت، گیلان</footer>
 </div>
 <script>
-var T={"روشن / تیره": "Light / Dark", "مشاهده نمونه‌کارها": "View portfolio", "تیمی چهارنفره برای ساختن، رشد دادن و خودکار کردن کسب‌وکار شما": "A four-person team to build, grow and automate your business", "از ایجنت و اتوماسیون هوش مصنوعی تا سناریو، ریلز، استوری و سئو؛ همه‌چیز در یک تیم، برای پروژه‌های برند و کسب‌وکار.": "From AI agents and automation to scripts, reels, stories and SEO: everything in one team, for brands and businesses.", "PHENAM · ۱۴۰۵": "PHENAM · 2026", "مانا حسینی · مدیر تیم Phenam": "Mana Hosseini · Phenam Team Manager", "ارتباط با ما": "Contact Us", "مدیر تیم": "Team Manager", "مانا حسینی": "Mana Hosseini", "برای دریافت مشاوره و شروع پروژه، با مدیر تیم تماس بگیرید.": "For a consultation or to start a project, contact the team manager.", "۴": "4", "۳+": "3+", "۴+": "4+", "۷+": "7+", "عضو متخصص": "Specialist members", "سال تجربه کار با AI": "Years working with AI", "ربات اینستاگرام ساخته‌شده": "Instagram bots built", "سال تدریس زبان انگلیسی": "Years teaching English", "خدمات تیم": "Services", "اعضای تیم": "The Team", "روش کار": "How We Work", "نمونه‌کارها": "Portfolio", "همه": "All", "ریلز": "Reels", "ویدیو": "Videos", "استوری": "Stories", "پست": "Posts", "اتوماسیون و ایجنت هوش مصنوعی": "AI Agents & Automation", "اتصال CRM، ربات تلگرام و اینستاگرام، ورک‌فلوهای n8n و ایجنت‌های پایتونی برای ساده‌کردن کار تیم‌ها.": "CRM integrations, Telegram and Instagram bots, n8n workflows and Python agents that simplify teamwork.", "تولید محتوا با هوش مصنوعی": "AI Content Production", "سناریونویسی، پرامپت‌نویسی و تولید ریلز، استوری و پست اسلایدی.": "Scriptwriting, prompt design and production of reels, stories and carousel posts.", "رشد پیج و سئو": "Page Growth & SEO", "مدیریت و رشد صفحه‌های اینستاگرام، سئوی سایت و بهینه‌سازی محتوا.": "Instagram page management and growth, website SEO and content optimization.", "محتوای انگلیسی و ویراستاری": "English Content & Editing", "تولید و ویرایش متن انگلیسی با پشتوانه‌ی مدرک TESOL و تدریس.": "English copywriting and editing, backed by a TESOL certificate and teaching experience.", "فائزه میروهابی": "Faezeh Mirvahabi", "عطیه فیاضی‌نیا": "Atieh Fayazinia", "نرگس عسگری": "Narges Asgari", "ف.م": "F.M", "ع.ف": "A.F", "ن.ع": "N.A", "م.ح": "M.H", "تخصص": "Expertise", "کارشناس هوش مصنوعی · بیزنکست": "AI Specialist · Biznext", "تولید محتوا با AI · سناریونویس · رشد پیج": "AI Content · Scriptwriter · Page Growth", "متخصص هوش مصنوعی": "AI Specialist", "ایجنت و اتوماسیون": "Agents & automation", "ربات اینستاگرام و تلگرام": "Instagram & Telegram bots", "اتصال CRM": "CRM integration", "سئو": "SEO", "ریلز و استوری": "Reels & stories", "پست اسلایدی": "Carousel posts", "سناریونویسی": "Scriptwriting", "پرامپت‌نویسی": "Prompt design", "برندبوک": "Brand book", "لوگو و کاراکتر": "Logo & character", "هوش مصنوعی": "AI", "انگلیسی": "English", "ترکی": "Turkish", "ژاپنی": "Japanese", "تولید محتوا با AI": "AI content", "رشد پیج": "Page growth", "ویراستاری": "Editing", "آموزش انگلیسی": "English teaching", "فرانسه": "French", "کره‌ای": "Korean", "حدود ۳ سال کار عملی با هوش مصنوعی": "About 3 years of hands-on work with AI", "ربات اینستاگرام برای مات فشن هاوس، TechFollow، بیزنکست و انجمن زنان گیلان": "Instagram bots for MAT Fashion House, TechFollow, Biznext and the Gilan Women’s Association", "سئوی سایت گیلانجا و استاد مسجدی": "SEO for the Gilanja and Ostad Masjedi websites", "کارشناسی مهندسی شبکه‌های کامپیوتری؛ ارشد تجارت الکترونیک، دانشگاه گیلان": "BSc in Computer Networks Engineering; MSc in E-Commerce, University of Guilan", "۱٫۵ سال سابقه؛ کارشناس ارشد تولید محتوا در Auto CA کانادا": "1.5 years of experience; Senior Content Specialist at Auto CA, Canada", "دیجیتال مارکتینگ و محتوا در بیزنکست و آبی قرمز": "Digital marketing and content at Biznext and Abi Ghermez", "طراحی سایت وردپرس، ادمینی و برنامه‌نویسی پایه": "WordPress web design, page administration and basic programming", "در حال تحصیل مهندسی کامپیوتر، دانشگاه آزاد رشت": "Studying Computer Engineering, Islamic Azad University, Rasht", "۶ ماه سابقه به‌عنوان متخصص هوش مصنوعی در یک شرکت خصوصی در رشت": "6 months as an AI specialist at a private company in Rasht", "کارشناسی مهندسی معماری، دانشگاه فنی و حرفه‌ای دکتر معین، با معدل ۱۹": "BSc in Architectural Engineering, Dr. Moein Technical & Vocational University, GPA 19/20", "تسلط پیشرفته بر AutoCAD، Revit، PowerPoint و Word": "Advanced proficiency in AutoCAD, Revit, PowerPoint and Word", "بیش از ۴ سال تدریس انگلیسی کودکان و بزرگسالان در آکادمی سفیر": "4+ years teaching English to children and adults at Safir Academy", "بیش از ۳ سال تدریس آنلاین در آکادمی آراشنیا": "3+ years of online teaching at Arashnia Academy", "مدرک TESOL، دانشگاه شهید بهشتی؛ ATHE سطح ۳ در Business، South College London": "TESOL certificate, Shahid Beheshti University; ATHE Level 3 in Business, South College London", "دانشجوی روان‌شناسی": "Psychology student", "شناخت": "Discover", "بررسی برند و هدف": "Brand and goal review", "برنامه": "Plan", "استراتژی و سناریو": "Strategy and script", "تولید": "Produce", "محتوا و اتوماسیون": "Content and automation", "رشد": "Grow", "تحلیل و بهبود": "Analyze and improve", "Phenam · رشت، گیلان": "Phenam · Rasht, Gilan"},TN={};
+var T={"روشن / تیره": "Light / Dark", "مشاهده نمونه‌کارها": "View portfolio", "تیمی چهارنفره برای ساختن، رشد دادن و خودکار کردن کسب‌وکار شما": "A four-person team to build, grow and automate your business", "از ایجنت و اتوماسیون هوش مصنوعی تا سناریو، ریلز، استوری و سئو؛ همه‌چیز در یک تیم، برای پروژه‌های برند و کسب‌وکار.": "From AI agents and automation to scripts, reels, stories and SEO: everything in one team, for brands and businesses.", "PHENAM · ۱۴۰۵": "PHENAM · 2026", "مانا حسینی · مدیر تیم Phenam": "Mana Hosseini · Phenam Team Manager", "ارتباط با ما": "Contact Us", "مدیر تیم": "Team Manager", "مانا حسینی": "Mana Hosseini", "برای دریافت مشاوره و شروع پروژه، با مدیر تیم تماس بگیرید.": "For a consultation or to start a project, contact the team manager.", "۴": "4", "۳+": "3+", "۴+": "4+", "۷+": "7+", "عضو متخصص": "Specialist members", "سال تجربه کار با AI": "Years working with AI", "ربات اینستاگرام ساخته‌شده": "Instagram bots built", "سال تدریس زبان انگلیسی": "Years teaching English", "خدمات تیم": "Services", "اعضای تیم": "The Team", "روش کار": "How We Work", "نمونه‌کارها": "Portfolio", "همه": "All", "ریلز": "Reels", "ویدیو": "Videos", "استوری": "Stories", "پست": "Posts", "اتوماسیون و ایجنت هوش مصنوعی": "AI Agents & Automation", "اتصال CRM، ربات تلگرام و اینستاگرام، ورک‌فلوهای n8n و ایجنت‌های پایتونی برای ساده‌کردن کار تیم‌ها.": "CRM integrations, Telegram and Instagram bots, n8n workflows and Python agents that simplify teamwork.", "تولید محتوا با هوش مصنوعی": "AI Content Production", "سناریونویسی، پرامپت‌نویسی و تولید ریلز، استوری و پست اسلایدی.": "Scriptwriting, prompt design and production of reels, stories and carousel posts.", "رشد پیج و سئو": "Page Growth & SEO", "مدیریت و رشد صفحه‌های اینستاگرام، سئوی سایت و بهینه‌سازی محتوا.": "Instagram page management and growth, website SEO and content optimization.", "محتوای انگلیسی و ویراستاری": "English Content & Editing", "تولید و ویرایش متن انگلیسی با پشتوانه‌ی مدرک TESOL و تدریس.": "English copywriting and editing, backed by a TESOL certificate and teaching experience.", "فائزه میروهابی": "Faezeh Mirvahabi", "عطیه فیاضی‌نیا": "Atieh Fayazinia", "نرگس عسگری": "Narges Asgari", "ف.م": "F.M", "ع.ف": "A.F", "ن.ع": "N.A", "م.ح": "M.H", "تخصص": "Expertise", "کارشناس هوش مصنوعی · بیزنکست": "AI Specialist · Biznext", "تولید محتوا با AI · سناریونویس · رشد پیج": "AI Content · Scriptwriter · Page Growth", "متخصص هوش مصنوعی": "AI Specialist", "ایجنت و اتوماسیون": "Agents & automation", "ربات اینستاگرام و تلگرام": "Instagram & Telegram bots", "اتصال CRM": "CRM integration", "سئو": "SEO", "ریلز و استوری": "Reels & stories", "پست اسلایدی": "Carousel posts", "سناریونویسی": "Scriptwriting", "پرامپت‌نویسی": "Prompt design", "برندبوک": "Brand book", "لوگو و کاراکتر": "Logo & character", "هوش مصنوعی": "AI", "انگلیسی": "English", "ترکی": "Turkish", "ژاپنی": "Japanese", "تولید محتوا با AI": "AI content", "رشد پیج": "Page growth", "ویراستاری": "Editing", "آموزش انگلیسی": "English teaching", "فرانسه": "French", "کره‌ای": "Korean", "حدود ۳ سال کار عملی با هوش مصنوعی": "About 3 years of hands-on work with AI", "ربات اینستاگرام برای مات فشن هاوس، TechFollow، بیزنکست و انجمن زنان گیلان": "Instagram bots for MAT Fashion House, TechFollow, Biznext and the Gilan Women’s Association", "سئوی سایت گیلانجا و استاد مسجدی": "SEO for the Gilanja and Ostad Masjedi websites", "کارشناسی مهندسی شبکه‌های کامپیوتری؛ ارشد تجارت الکترونیک، دانشگاه گیلان": "BSc in Computer Networks Engineering; MSc in E-Commerce, University of Guilan", "۱٫۵ سال سابقه؛ کارشناس ارشد تولید محتوا در Auto CA کانادا": "1.5 years of experience; Senior Content Specialist at Auto CA, Canada", "دیجیتال مارکتینگ و محتوا در بیزنکست و آبی قرمز": "Digital marketing and content at Biznext and Abi Ghermez", "طراحی سایت وردپرس، ادمینی و برنامه‌نویسی پایه": "WordPress web design, page administration and basic programming", "در حال تحصیل مهندسی کامپیوتر، دانشگاه آزاد رشت": "Studying Computer Engineering, Islamic Azad University, Rasht", "۶ ماه سابقه به‌عنوان متخصص هوش مصنوعی در یک شرکت خصوصی در رشت": "6 months as an AI specialist at a private company in Rasht", "کارشناسی مهندسی معماری، دانشگاه فنی و حرفه‌ای دکتر معین، با معدل ۱۹": "BSc in Architectural Engineering, Dr. Moein Technical & Vocational University, GPA 19/20", "تسلط پیشرفته بر AutoCAD، Revit، PowerPoint و Word": "Advanced proficiency in AutoCAD, Revit, PowerPoint and Word", "بیش از ۴ سال تدریس انگلیسی کودکان و بزرگسالان در آکادمی سفیر": "4+ years teaching English to children and adults at Safir Academy", "بیش از ۳ سال تدریس آنلاین در آکادمی آراشنیا": "3+ years of online teaching at Arashnia Academy", "مدرک TESOL، دانشگاه شهید بهشتی؛ ATHE سطح ۳ در Business، South College London": "TESOL certificate, Shahid Beheshti University; ATHE Level 3 in Business, South College London", "دانشجوی روان‌شناسی": "Psychology student", "شناخت": "Discover", "بررسی برند و هدف": "Brand and goal review", "برنامه": "Plan", "استراتژی و سناریو": "Strategy and script", "تولید": "Produce", "محتوا و اتوماسیون": "Content and automation", "رشد": "Grow", "تحلیل و بهبود": "Analyze and improve", "Phenam · رشت، گیلان": "Phenam · Rasht, Gilan"},X={"درخواست مشاوره":"Request a Consultation","مشاهده پورتفولیوی فائزه ↗":"View Faezeh’s Portfolio ↗","نام و نام خانوادگی":"Full name","شماره تماس":"Phone number","ایمیل (اختیاری)":"Email (optional)","خدمت مورد نظر":"Service","توضیحات پروژه":"About your project","ارسال درخواست":"Send request","موقعیت ما":"Our Location","ایران، گیلان، رشت":"Iran, Gilan, Rasht"},TN={};
+Object.assign(T,X);
 Object.keys(T).forEach(function(k){TN[k.replace(/[\u200c\s]/g,'')]=T[k]});
-var EMAIL='fenamofficial@gmail.com',EN=false,F='all',orig=new Map(),CL={post:['پست','Post'],story:['استوری','Story'],reel:['ریلز','Reel'],video:['ویدیو','Video']};
+var EMAIL='fenamofficial@gmail.com',EN=true,F='all',orig=new Map(),CL={post:['پست','Post'],story:['استوری','Story'],reel:['ریلز','Reel'],video:['ویدیو','Video']};
 var B=[
 ['Sahar Gold','Sahar Gold','طلا و جواهر','Gold & jewelry',['post:sahar-01','post:sahar-02','post:sahar-03','post:sahar-04','post:sahar-05','story:sahar-story-01','story:sahar-story-02']],
 ['Prince Jewellery','Prince Jewellery','جواهرسازی','Jewelry',['story:prince-79','story:prince-80','story:prince-81','story:prince-82','story:prince-83','story:prince-84']],
 ['جواهری مارتین','Martin Jewelry Gallery','گالری جواهر','Jewelry gallery',['story:martin-01','story:martin-02','story:martin-03','story:martin-04','story:martin-05']],
-['طلای مسلم','Muslim Gold Gallery','نرخ روز طلا','Daily gold rate',['story:muslim-01']],
-['سالن ناخن SA','SA Nail Salon','زیبایی و ناخن','Beauty & nails',['post:nail-01','post:nail-02','post:nail-03']],
-['مت فشن هاوس','MAT Fashion House','مد و پوشاک','Fashion',['reel:mat-01','reel:mat-02','video:mat-03']],
+['طلای مسلمی','Moslemi Gold Gallery','محصولات و نرخ روز طلا','Products & daily gold rate',['story:moslemi-02','story:moslemi-03','story:moslemi-04','story:moslemi-05','story:muslim-01']],
+['سالن ناخن SA','SA Nail Salon','نمونه کاور هایلایت','Highlight cover samples',['post:nail-01','post:nail-02','post:nail-03']],
+['مات فشن هاوس','MAT Fashion House','مد و پوشاک','Fashion',['reel:mat-01','reel:mat-02','video:mat-03']],
 ['TechFollow','TechFollow','','',['reel:techfollow-01','reel:techfollow-02','reel:techfollow-03']],
 ['آبی‌قرمز','Abi Ghermez','','',['video:abighermez-01','video:abighermez-02']],
 ['رستوران کیلان گراند','Gilan Grand Restaurant','رستوران','Restaurant',['video:grand-01','video:grand-02']],
@@ -208,7 +238,7 @@ B.forEach(function(b){var it=b[4].filter(function(s){return F==='all'||s.split('
 var sec=document.createElement('section');sec.className='br';
 sec.innerHTML='<h3 class="bn">'+(EN?b[1]:b[0])+(b[2]?'<small>'+(EN?b[3]:b[2])+'</small>':'')+'<i>'+it.length+'</i></h3><div class="wg"></div>';
 var wg=sec.lastChild;
-it.forEach(function(s){var p=s.split(':'),c=p[0],n=p[1],v=c==='reel'||c==='video',src=v?''+n:''+n+'.webp',lab=CL[c][EN?1:0];
+it.forEach(function(s){var p=s.split(':'),c=p[0],n=p[1],v=c==='reel'||c==='video',src=v?''+n:''+n+'.webp',lab=n.indexOf('nail')===0?(EN?'Highlight cover':'کاور هایلایت'):CL[c][EN?1:0];
 var d=document.createElement('div');d.className='w';d.style.aspectRatio=c==='post'?'3/4':'9/16';
 d.innerHTML='<img loading="lazy" src="'+(v?src+'.jpg':src)+'" alt="'+lab+'">'+(v?'<span class="pl">▶</span>':'')+'<div class="cp">'+lab+'</div>';
 d.onclick=function(){lc.innerHTML=v?'<video src="'+src+'.mp4" controls autoplay playsinline></video>':'<img src="'+src+'" alt="">';lb.classList.add('on')};
@@ -221,7 +251,14 @@ document.getElementById('fl').onclick=function(e){var c=e.target.dataset.c;if(!c
 document.getElementById('lg').onclick=function(){EN=!EN;tr();R()};
 document.getElementById('th').onclick=function(){var r=document.documentElement;r.setAttribute('data-theme',r.getAttribute('data-theme')==='dark'?'light':'dark')};
 if(EMAIL){var m=document.getElementById('em');m.href='mailto:'+EMAIL;m.textContent=EMAIL;m.style.display=''}
-R();
+var cf=document.getElementById('cf'),st=document.getElementById('st');
+cf.onsubmit=function(e){e.preventDefault();var btn=cf.querySelector('button'),d=Object.fromEntries(new FormData(cf));
+d._subject='New consultation request - Phenam';btn.disabled=true;st.textContent=EN?'Sending…':'در حال ارسال…';
+fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)})
+.then(function(r){return r.json()}).then(function(j){if(String(j.success)!=='true')throw 0;cf.reset();st.textContent=EN?'Request sent. We will contact you soon.':'درخواست ارسال شد. به‌زودی با شما تماس می‌گیریم.'})
+.catch(function(){st.textContent=(EN?'Could not send. Please email or call us: ':'ارسال نشد. لطفاً ایمیل بزنید یا تماس بگیرید: ')+EMAIL})
+.then(function(){btn.disabled=false})};
+tr();R();
 </script>
 </body>
 </html>
